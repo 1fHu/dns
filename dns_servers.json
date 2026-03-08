@@ -1,0 +1,32 @@
+{
+  "aliyun_primary": {
+    "ip": "223.5.5.5",
+    "port": 53,
+    "provider": "Alibaba Public DNS"
+  },
+  "aliyun_secondary": {
+    "ip": "223.6.6.6",
+    "port": 53,
+    "provider": "Alibaba Public DNS"
+  },
+  "cloudflare_primary": {
+    "ip": "1.1.1.1",
+    "port": 53,
+    "provider": "Cloudflare Public DNS"
+  },
+  "cloudflare_secondary": {
+    "ip": "1.0.0.1",
+    "port": 53,
+    "provider": "Cloudflare Public DNS"
+  },
+  "google_primary": {
+    "ip": "8.8.8.8",
+    "port": 53,
+    "provider": "Google Public DNS"
+  },
+  "google_secondary": {
+    "ip": "8.8.4.4",
+    "port": 53,
+    "provider": "Google Public DNS"
+  }
+}
